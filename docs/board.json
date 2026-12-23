@@ -1,0 +1,257 @@
+{
+ "updated": "2026-12-15",
+ "series": [
+  {
+   "id": 235838,
+   "title": "Barbara Gordon: Breakout",
+   "publisher": "DC",
+   "run_length": 8,
+   "last_out": "2026-12-09",
+   "rated": "after #6",
+   "tier": "average"
+  },
+  {
+   "id": 234204,
+   "title": "Punisher",
+   "publisher": "Marvel",
+   "run_length": 11,
+   "last_out": "2026-12-09",
+   "rated": "after #6",
+   "tier": "average"
+  },
+  {
+   "id": 233269,
+   "title": "Marc Spector: Moon Knight",
+   "publisher": "Marvel",
+   "run_length": 10,
+   "last_out": "2026-11-18",
+   "rated": "after #6",
+   "tier": "riskier"
+  },
+  {
+   "id": 242437,
+   "title": "Maximum X-Men",
+   "publisher": "Marvel",
+   "run_length": 1,
+   "last_out": "2026-12-02",
+   "rated": "at launch",
+   "tier": "riskier"
+  },
+  {
+   "id": 240078,
+   "title": "Midnight Fantastic Four",
+   "publisher": "Marvel",
+   "run_length": 2,
+   "last_out": "2026-11-18",
+   "rated": "at launch",
+   "tier": "riskier"
+  },
+  {
+   "id": 240077,
+   "title": "Midnight Spider-Man",
+   "publisher": "Marvel",
+   "run_length": 2,
+   "last_out": "2026-11-18",
+   "rated": "at launch",
+   "tier": "riskier"
+  },
+  {
+   "id": 240953,
+   "title": "Midnight X-Men",
+   "publisher": "Marvel",
+   "run_length": 2,
+   "last_out": "2026-11-18",
+   "rated": "at launch",
+   "tier": "riskier"
+  },
+  {
+   "id": 238556,
+   "title": "Miles Morales: Spider-Man",
+   "publisher": "Marvel",
+   "run_length": 4,
+   "last_out": "2026-11-04",
+   "rated": "at launch",
+   "tier": "riskier"
+  },
+  {
+   "id": 241548,
+   "title": "Spider-Woman",
+   "publisher": "Marvel",
+   "run_length": 1,
+   "last_out": "2026-11-04",
+   "rated": "at launch",
+   "tier": "riskier"
+  },
+  {
+   "id": 233270,
+   "title": "Wade Wilson: Deadpool",
+   "publisher": "Marvel",
+   "run_length": 11,
+   "last_out": "2026-12-09",
+   "rated": "after #6",
+   "tier": "riskier"
+  },
+  {
+   "id": 232721,
+   "title": "X-Men United",
+   "publisher": "Marvel",
+   "run_length": 9,
+   "last_out": "2026-11-11",
+   "rated": "after #6",
+   "tier": "riskier"
+  },
+  {
+   "id": 242111,
+   "title": "X-Orcists",
+   "publisher": "Marvel",
+   "run_length": 1,
+   "last_out": "2026-11-18",
+   "rated": "at launch",
+   "tier": "riskier"
+  },
+  {
+   "id": 239257,
+   "title": "Avengers",
+   "publisher": "Marvel",
+   "run_length": 1,
+   "last_out": "2026-11-04",
+   "rated": "at launch",
+   "tier": "safer"
+  },
+  {
+   "id": 233426,
+   "title": "Batwoman",
+   "publisher": "DC",
+   "run_length": 9,
+   "last_out": "2026-11-18",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 233344,
+   "title": "Bleeding Hearts",
+   "publisher": "DC",
+   "run_length": 9,
+   "last_out": "2026-11-11",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 234245,
+   "title": "Daredevil",
+   "publisher": "Marvel",
+   "run_length": 9,
+   "last_out": "2026-11-11",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 233427,
+   "title": "Deathstroke: The Terminator",
+   "publisher": "DC",
+   "run_length": 9,
+   "last_out": "2026-11-18",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 233792,
+   "title": "End of Life",
+   "publisher": "DC",
+   "run_length": 10,
+   "last_out": "2026-11-18",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 240893,
+   "title": "Gangs of Gotham",
+   "publisher": "DC",
+   "run_length": 2,
+   "last_out": "2026-12-02",
+   "rated": "at launch",
+   "tier": "safer"
+  },
+  {
+   "id": 232591,
+   "title": "Iron Man",
+   "publisher": "Marvel",
+   "run_length": 12,
+   "last_out": "2026-12-02",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 238885,
+   "title": "Legion of Super-Heroes",
+   "publisher": "DC",
+   "run_length": 4,
+   "last_out": "2026-12-09",
+   "rated": "at launch",
+   "tier": "safer"
+  },
+  {
+   "id": 233425,
+   "title": "Lobo",
+   "publisher": "DC",
+   "run_length": 9,
+   "last_out": "2026-11-18",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 239508,
+   "title": "Teen Titans",
+   "publisher": "DC",
+   "run_length": 4,
+   "last_out": "2026-12-09",
+   "rated": "at launch",
+   "tier": "safer"
+  },
+  {
+   "id": 240275,
+   "title": "The Demon",
+   "publisher": "DC",
+   "run_length": 3,
+   "last_out": "2026-12-02",
+   "rated": "at launch",
+   "tier": "safer"
+  },
+  {
+   "id": 238886,
+   "title": "The Doom Patrol",
+   "publisher": "DC",
+   "run_length": 4,
+   "last_out": "2026-12-09",
+   "rated": "at launch",
+   "tier": "safer"
+  },
+  {
+   "id": 234269,
+   "title": "The Fury of Firestorm",
+   "publisher": "DC",
+   "run_length": 9,
+   "last_out": "2026-12-09",
+   "rated": "after #6",
+   "tier": "safer"
+  },
+  {
+   "id": 240801,
+   "title": "Venom",
+   "publisher": "Marvel",
+   "run_length": 2,
+   "last_out": "2026-11-25",
+   "rated": "at launch",
+   "tier": "safer"
+  },
+  {
+   "id": 235449,
+   "title": "Zatanna",
+   "publisher": "DC",
+   "run_length": 8,
+   "last_out": "2026-11-25",
+   "rated": "after #6",
+   "tier": "safer"
+  }
+ ]
+}
