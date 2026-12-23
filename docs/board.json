@@ -2,15 +2,6 @@
  "updated": "2026-12-15",
  "series": [
   {
-   "id": 235838,
-   "title": "Barbara Gordon: Breakout",
-   "publisher": "DC",
-   "run_length": 8,
-   "last_out": "2026-12-09",
-   "rated": "after #6",
-   "tier": "average"
-  },
-  {
    "id": 234204,
    "title": "Punisher",
    "publisher": "Marvel",
@@ -98,15 +89,6 @@
    "run_length": 9,
    "last_out": "2026-11-11",
    "rated": "after #6",
-   "tier": "riskier"
-  },
-  {
-   "id": 242111,
-   "title": "X-Orcists",
-   "publisher": "Marvel",
-   "run_length": 1,
-   "last_out": "2026-11-18",
-   "rated": "at launch",
    "tier": "riskier"
   },
   {
